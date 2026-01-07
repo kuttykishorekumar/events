@@ -1,0 +1,69 @@
+/* Page background */
+.about-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+  padding: 60px 80px;
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Main heading */
+.about-page h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #f84464;
+  letter-spacing: 1px;
+}
+
+/* Paragraph text */
+.about-page p {
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+  color: #dddddd;
+  max-width: 900px;
+}
+
+/* Contact section box */
+.contact-box {
+  margin-top: 50px;
+  background: #151515;
+  border-left: 6px solid #f84464;
+  padding: 30px 35px;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+  max-width: 500px;
+  transition: transform 0.3s ease;
+}
+
+/* Contact heading */
+.contact-box h2 {
+  margin-bottom: 18px;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* Contact text */
+.contact-box p {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #cccccc;
+}
+
+/* Hover effect */
+.contact-box:hover {
+  transform: translateY(-5px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-page {
+    padding: 40px 20px;
+  }
+
+  .about-page h1 {
+    font-size: 32px;
+  }
+}

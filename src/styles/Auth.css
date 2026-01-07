@@ -1,0 +1,89 @@
+/* Full page */
+.auth-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f700ff, #34e1f8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card */
+.auth-container {
+  width: 380px;
+  background: #323532;
+  padding: 35px 30px;
+  border-radius: 14px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.6);
+}
+
+/* Title */
+.auth-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Form layout */
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Inputs */
+.auth-container input {
+  padding: 12px 14px;
+  background: #1f1f1f;
+  border: 1px solid #333;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #ffffff;
+  outline: none;
+}
+
+/* Placeholder */
+.auth-container input::placeholder {
+  color: #aaa;
+}
+
+/* Focus */
+.auth-container input:focus {
+  border-color: #77f844;
+  box-shadow: 0 0 0 2px rgba(248, 68, 100, 0.3);
+}
+
+/* Button */
+.auth-container button {
+  margin-top: 10px;
+  padding: 12px;
+  background: #68f844;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.auth-container button:hover {
+  background: #d73755;
+  transform: translateY(-2px);
+}
+
+/* Switch text */
+.auth-switch {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.auth-switch span {
+  color: #f84464;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 5px;
+}

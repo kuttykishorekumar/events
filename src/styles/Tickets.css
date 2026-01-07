@@ -1,0 +1,75 @@
+.ticket-page {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  background:linear-gradient(rgb(233, 149, 198),rgb(152, 212, 240));
+  min-height: 80vh;
+}
+
+.ticket-card {
+  display: flex;
+  background: #fff;
+  border-radius: 12px;
+  width: 800px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+.ticket-img {
+  width: 45%;
+  object-fit: cover;
+}
+
+.ticket-info {
+  padding: 30px;
+  width: 55%;
+}
+
+.ticket-info h2 {
+  margin-bottom: 10px;
+}
+
+.ticket-info p {
+  margin: 6px 0;
+  color: #555;
+}
+
+.ticket-counter {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.ticket-counter button {
+  width: 35px;
+  height: 35px;
+  font-size: 18px;
+  border: none;
+  background: #222;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.ticket-counter span {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.price {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.confirm-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #f84464;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+}

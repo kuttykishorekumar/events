@@ -1,0 +1,61 @@
+.details-page {
+  padding: 30px;
+  background:linear-gradient(rgb(238, 172, 205),rgb(139, 225, 240));
+}
+
+/* Layout */
+.details-container {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  
+}
+
+/* LEFT IMAGE */
+.details-image {
+  flex: 2;
+}
+
+.details-image img {
+  width: 100%;
+  height: 420px;          /* 👈 image size fix */
+  object-fit: cover;      /* 👈 important */
+  border-radius: 16px;
+  
+}
+
+/* RIGHT INFO CARD */
+.details-info {
+  flex: 1;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  
+}
+
+.details-info h2 {
+  margin-bottom: 15px;
+}
+
+.details-info p {
+  margin: 8px 0;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+/* BUTTON */
+.book-btn {
+  width: 100%;
+  padding: 14px;
+  background: #f84464;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}

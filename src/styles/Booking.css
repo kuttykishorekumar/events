@@ -1,0 +1,48 @@
+.booking-box {
+  max-width: 420px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.booking-box h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.booking-box label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.booking-box input {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 20px;
+}
+
+.booking-box h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.booking-box button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  background-color: #f84464; /* BookMyShow red */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.booking-box button:hover {
+  background-color: #e23352;
+}
